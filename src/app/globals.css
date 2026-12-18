@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-stone: #f8f7f5;
+  --bg-linen: #efede9;
+  --bg-charcoal: #151413;
+  --ink-primary: #1a1918;
+  --ink-secondary: #5c5954;
+  --ink-muted: #8a867f;
+  --accent-bronze: #9c7e54;
+  --accent-bronze-light: #c4a97d;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: var(--ink-primary);
+  font-family: var(--font-display), var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display-cond {
+  font-family: var(--font-display), system-ui, sans-serif;
+}
+
+.font-body-clean {
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+.font-mono-arch {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+.arch-grid-lines {
+  background-image: linear-gradient(
+    to right,
+    rgba(22, 21, 20, 0.05) 1px,
+    transparent 1px
+  );
+  background-size: 20% 100%;
+}
+
+.arch-grid-lines-dark {
+  background-image: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.07) 1px,
+    transparent 1px
+  );
+  background-size: 20% 100%;
+}
+
+.arch-hatch-pattern {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(22, 21, 20, 0.1) 0px,
+    rgba(22, 21, 20, 0.1) 1px,
+    transparent 1px,
+    transparent 6px
+  );
+}
+
+@keyframes subtleZoom {
+  0% {
+    transform: scale(1.04);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-subtle-zoom {
+  animation: subtleZoom 7.5s ease-out forwards;
+}
